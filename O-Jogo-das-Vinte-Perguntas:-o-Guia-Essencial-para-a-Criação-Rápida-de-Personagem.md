@@ -28,7 +28,7 @@ Escolha uma das famílias disponíveis dentro de seu clã e anote na ficha de pe
 
 > O Clã Caranguejo é um dos sete Grandes Clãs, atuando como os Defensores de Rokugan. Eles passam as suas vidas acima da Muralha Kaiu, se mantendo vigilantes ao longo da borda setentrional de Rokugan para defender o Império do próximo ataque das Terras Sombrias.
 
-Para mais informações sobre o clã Caranguejo, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_Caranguejo).
+*Para mais informações sobre o clã Caranguejo, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_Caranguejo).*
 
 
 #### A Família Hida
@@ -48,9 +48,9 @@ Para mais informações sobre o clã Caranguejo, clique [aqui](https://l5a.fando
 - Glória: 39
 - Riqueza Inicial: 3 koku
 
-Os Hiruma são uma das famílias fundadoras do Clã Caranguejo. Sua fortaleza ancestral é o Castelo Hiruma.
+> Os Hiruma são uma das famílias fundadoras do Clã Caranguejo. Sua fortaleza ancestral é o Castelo Hiruma.
 
-Para mais informações sobre a família Hiruma, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Hiruma).
+*Para mais informações sobre a família Hiruma, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Hiruma).*
 
 
 #### A Família Kaiu
@@ -59,9 +59,9 @@ Para mais informações sobre a família Hiruma, clique [aqui](https://l5a.fando
 - Glória: 40
 - Riqueza Inicial: 5 koku
 
-Os Kaiu são uma das famílias fundadoras do Clã Caranguejo, conhecidos pelo seu conhecimento em máquinas de cerco. O Castelo do Carpinteiro é o seu centro ancestral de poder.
+> Os Kaiu são uma das famílias fundadoras do Clã Caranguejo, conhecidos pelo seu conhecimento em máquinas de cerco. O Castelo do Carpinteiro é o seu centro ancestral de poder.
 
-Para mais informações sobre a família Kaiu, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Kaiu).
+*Para mais informações sobre a família Kaiu, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Kaiu).*
 
 
 #### A Família Kuni
@@ -70,9 +70,9 @@ Para mais informações sobre a família Kaiu, clique [aqui](https://l5a.fandom.
 - Glória: 4
 - Riqueza Inicial: 4 koku
 
-Durante a fundação do clã, três homens deram um passo adiante para se provarem e foram enviados pelo kami Hida para matar um terrível demônio. Trabalhando juntos, eles prevaleceram e foram aceitos como fundadores das grandes famílias do Caranguejo. O fundador dos Kuni estudou as fraquezas do demônio, e as atribuições de seus descendentes, como sacerdotes e estudiosos, ainda refletem esta batalha lendária.
+> Durante a fundação do clã, três homens deram um passo adiante para se provarem e foram enviados pelo kami Hida para matar um terrível demônio. Trabalhando juntos, eles prevaleceram e foram aceitos como fundadores das grandes famílias do Caranguejo. O fundador dos Kuni estudou as fraquezas do demônio, e as atribuições de seus descendentes, como sacerdotes e estudiosos, ainda refletem esta batalha lendária.
 
-Para mais informações sobre a família Kuni, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Kuni).
+*Para mais informações sobre a família Kuni, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Kuni).*
 
 
 #### A Família Yasuki
@@ -81,9 +81,9 @@ Para mais informações sobre a família Kuni, clique [aqui](https://l5a.fandom.
 - Glória: 39
 - Riqueza Inicial: 10 koku
 
-Os Yasuki são uma família do Clã Caranguejo, tendo antes sido parte do Clã Garça. Os Yasuki treinam como cortesãos na negociação e no comércio. As Mansões da Garça Negra são seu centro ancestral de poder.
+> Os Yasuki são uma família do Clã Caranguejo, tendo antes sido parte do Clã Garça. Os Yasuki treinam como cortesãos na negociação e no comércio. As Mansões da Garça Negra são seu centro ancestral de poder.
 
-Para mais informações sobre a família Yasuki, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Yasuki).
+*Para mais informações sobre a família Yasuki, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Yasuki).*
 
 
 
@@ -93,9 +93,9 @@ Para mais informações sobre a família Yasuki, clique [aqui](https://l5a.fando
 - Incremento de Perícia: +1 Cultura
 - Status: 35
 
-O Clã Garça é um dos sete Grandes Clãs. Eles são tanto respeitados quanto odiados pelas suas conquistas, admirados e invejados por sua graça e elegância. Eles são considerados a Mão Esquerda do Imperador.
+> O Clã Garça é um dos sete Grandes Clãs. Eles são tanto respeitados quanto odiados pelas suas conquistas, admirados e invejados por sua graça e elegância. Eles são considerados a Mão Esquerda do Imperador.
 
-Para mais informações sobre o clã Garça, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_Gar%C3%A7a).
+*Para mais informações sobre o clã Garça, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_Gar%C3%A7a).*
 
 
 #### A Família Asahina
@@ -104,9 +104,9 @@ Para mais informações sobre o clã Garça, clique [aqui](https://l5a.fandom.co
 - Glória: 40
 - Riqueza Inicial: 6 koku
 
-Os Asahina são uma pacífica família shugenja do Clã Garça. Eles são mediadores e curandeiros que não gostam da violência e dos campos de batalha. Seus delicados talismãs tsangusuri protegem aqueles que marcham para a guerra.
+> Os Asahina são uma pacífica família shugenja do Clã Garça. Eles são mediadores e curandeiros que não gostam da violência e dos campos de batalha. Seus delicados talismãs tsangusuri protegem aqueles que marcham para a guerra.
 
-Para mais informações sobre a família Asahina, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Asahina).
+*Para mais informações sobre a família Asahina, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Asahina).*
 
 
 #### A Família Daidoji
@@ -115,9 +115,9 @@ Para mais informações sobre a família Asahina, clique [aqui](https://l5a.fand
 - Glória: 40
 - Riqueza Inicial: 7 koku
 
-Os Daidoji atuam incansavelmente como guardiões não apenas do bem-estar do clã, mas também de sua honra. Eles são chamados de Garças de Ferro, uma arma afiada, mas discreta, brandida em defesa do clã nos tempos de conflito. Seus Samurais atuam como algumas das melhores tropas de choque do Império Esmeralda, e eles formam o grosso dos exércitos da Garça
+> Os Daidoji atuam incansavelmente como guardiões não apenas do bem-estar do clã, mas também de sua honra. Eles são chamados de Garças de Ferro, uma arma afiada, mas discreta, brandida em defesa do clã nos tempos de conflito. Seus Samurais atuam como algumas das melhores tropas de choque do Império Esmeralda, e eles formam o grosso dos exércitos da Garça
 
-Para mais informações sobre a família Daidoji, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Daidoji).
+*Para mais informações sobre a família Daidoji, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Daidoji).*
 
 
 #### A Família Doji
@@ -126,9 +126,9 @@ Para mais informações sobre a família Daidoji, clique [aqui](https://l5a.fand
 - Glória: 44
 - Riqueza Inicial: 8 koku
 
-A Família Doji, fundada pela Kami Doji, é a família governante do Clã Garça. Eles são considerádos o pináculo da graça e da beleza. É tradicional que o Imperador escolha um cônjuge vindo da família Doji.
+> A Família Doji, fundada pela Kami Doji, é a família governante do Clã Garça. Eles são considerádos o pináculo da graça e da beleza. É tradicional que o Imperador escolha um cônjuge vindo da família Doji.
 
-Para mais informações sobre a família Doji, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Doji).
+*Para mais informações sobre a família Doji, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Doji).*
 
 
 #### A Família Kakita
@@ -137,9 +137,9 @@ Para mais informações sobre a família Doji, clique [aqui](https://l5a.fandom.
 - Glória: 44
 - Riqueza Inicial: 7 koku
 
-Considerados os maiores duelistas do Império, os Kakita são uma das famílias fundadoras do clã Garça. Os graciosos e atléticos kakita tendem a se focar em uma única Perícia, como a arte da espada ou do pincel.
+> Considerados os maiores duelistas do Império, os Kakita são uma das famílias fundadoras do clã Garça. Os graciosos e atléticos kakita tendem a se focar em uma única Perícia, como a arte da espada ou do pincel.
 
-Para mais informações sobre a família Kakita, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Kakita).
+*Para mais informações sobre a família Kakita, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Kakita).*
 
 
 
@@ -149,9 +149,9 @@ Para mais informações sobre a família Kakita, clique [aqui](https://l5a.fando
 - Incremento de Perícia: +1 Meditação
 - Status: 30
 
-O Clã Dragão é um dos sete Grandes Clãs, foi fundado pelo Kami Togashi. De seus monastérios e fortalezas nas montanhas, o Clã Dragão observou o resto de Rokugan, cuidadosamente considerando e intervindo no momento apropriado. Como um clã de místicos e monges, o Dragão parece estranho aos olhos dos outros rokugani.
+> O Clã Dragão é um dos sete Grandes Clãs, foi fundado pelo Kami Togashi. De seus monastérios e fortalezas nas montanhas, o Clã Dragão observou o resto de Rokugan, cuidadosamente considerando e intervindo no momento apropriado. Como um clã de místicos e monges, o Dragão parece estranho aos olhos dos outros rokugani.
 
-Para mais informações sobre o clã Dragão, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_Drag%C3%A3o).
+*Para mais informações sobre o clã Dragão, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_Drag%C3%A3o).*
 
 
 #### A Família Agasha
@@ -160,9 +160,9 @@ Para mais informações sobre o clã Dragão, clique [aqui](https://l5a.fandom.c
 - Glória: 40
 - Riqueza Inicial: 4 koku
 
-Os Agasha são uma família do Clã Dragão, conhecidos por seus shugenja e por seus alquimistas, que preparam poções poderosas.
+> Os Agasha são uma família do Clã Dragão, conhecidos por seus shugenja e por seus alquimistas, que preparam poções poderosas.
 
-Para mais informações sobre a família Agasha, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Agasha).
+*Para mais informações sobre a família Agasha, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Agasha).*
 
 
 #### A Família Kitsuki
@@ -171,9 +171,9 @@ Para mais informações sobre a família Agasha, clique [aqui](https://l5a.fando
 - Glória: 44
 - Riqueza Inicial: 6 koku
 
-A família Kitsuki é uma pequena família de cortesãos que também estudam a arte da espada. O treinamento deles os ensinava a juntar pequenas pistas para formar um panorama maior, de forma que poucos conseguem entender. Com bons olhos para descobrir engodos e aptidão para desencavar a verdade, eles também servem ao Império como magistrados.
+> A família Kitsuki é uma pequena família de cortesãos que também estudam a arte da espada. O treinamento deles os ensinava a juntar pequenas pistas para formar um panorama maior, de forma que poucos conseguem entender. Com bons olhos para descobrir engodos e aptidão para desencavar a verdade, eles também servem ao Império como magistrados.
 
-Para mais informações sobre a família Kitsuki, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Kitsuki).
+*Para mais informações sobre a família Kitsuki, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Kitsuki).*
 
 
 #### A Família Mirumoto
@@ -182,9 +182,9 @@ Para mais informações sobre a família Kitsuki, clique [aqui](https://l5a.fand
 - Glória: 44
 - Riqueza Inicial: 5 koku
 
-A família Mirumoto produz alguns dos melhores espadachins de Rokugan, que praticam um estilo complicado conhecido como niten, "Dois Céus" empunhando a Katana e a Wakizashi simultaneamente.
+> A família Mirumoto produz alguns dos melhores espadachins de Rokugan, que praticam um estilo complicado conhecido como niten, "Dois Céus" empunhando a Katana e a Wakizashi simultaneamente.
 
-Para mais informações sobre a família Mirumoto, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Mirumoto).
+*Para mais informações sobre a família Mirumoto, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Mirumoto).*
 
 
 #### A Família Togashi
@@ -193,9 +193,9 @@ Para mais informações sobre a família Mirumoto, clique [aqui](https://l5a.fan
 - Glória: 45
 - Riqueza Inicial: 3 koku
 
-A família Togashi é a família mais estranha do Império. Monges Togashi viajam pelo Império, conhecidos por todos por suas Perícias no Kôan e nas artes marciais, assim como por suas belas tatuagens místicas, que os concede Perícias sobrenaturais.
+> A família Togashi é a família mais estranha do Império. Monges Togashi viajam pelo Império, conhecidos por todos por suas Perícias no Kôan e nas artes marciais, assim como por suas belas tatuagens místicas, que os concede Perícias sobrenaturais.
 
-Para mais informações sobre a família Togashi, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Togashi).
+*Para mais informações sobre a família Togashi, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Togashi).*
 
 
 
@@ -205,9 +205,9 @@ Para mais informações sobre a família Togashi, clique [aqui](https://l5a.fand
 - Incremento de Perícia: +1 Tática
 - Status: 35
 
-O leão é o clã mais militarizado do Império, possuindo um exército enorme e uma rotina de treinamento incansável, além de uma economia projetada para apoiar a guerra. Seus exércitos são enormes e usam a força dos números para sobrepujar os oponentes.
+> O leão é o clã mais militarizado do Império, possuindo um exército enorme e uma rotina de treinamento incansável, além de uma economia projetada para apoiar a guerra. Seus exércitos são enormes e usam a força dos números para sobrepujar os oponentes.
 
-Para mais informações sobre o clã Leão, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_Le%C3%A3o).
+*Para mais informações sobre o clã Leão, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_Le%C3%A3o).*
 
 
 #### A Família Akodo
@@ -216,9 +216,9 @@ Para mais informações sobre o clã Leão, clique [aqui](https://l5a.fandom.com
 - Glória: 44
 - Riqueza Inicial: 5 koku
 
-A família Akodo carrega o nome do fundador do Clã Leão, o Kami: Akodo Caolho. De acordo com todas as histórias, por mil anos nenhum general Akodo perdeu uma batalha, o que concedeu à família uma reputação de serem generais invencíveis e táticos brilhantes em Rokugan. “Nenhum exército liderado por Akodo jamais conheceu a derrota.”
+> A família Akodo carrega o nome do fundador do Clã Leão, o Kami: Akodo Caolho. De acordo com todas as histórias, por mil anos nenhum general Akodo perdeu uma batalha, o que concedeu à família uma reputação de serem generais invencíveis e táticos brilhantes em Rokugan. “Nenhum exército liderado por Akodo jamais conheceu a derrota.”
 
-Para mais informações sobre a família Akodo, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Akodo).
+*Para mais informações sobre a família Akodo, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Akodo).*
 
 
 #### A Família Ikoma
@@ -227,9 +227,9 @@ Para mais informações sobre a família Akodo, clique [aqui](https://l5a.fandom
 - Glória: 40
 - Riqueza Inicial: 5 koku
 
-A família Ikoma possui os melhores contadores de histórias do Império, seus bardos mostram abertamente as emoções que os samurais do Clã Leão devem esconder. Vangloriações, lágrimas e histórias são as ferramentas que os Ikoma utilizam para conquistar os objetivos do Leão nas cortes.
+> A família Ikoma possui os melhores contadores de histórias do Império, seus bardos mostram abertamente as emoções que os samurais do Clã Leão devem esconder. Vangloriações, lágrimas e histórias são as ferramentas que os Ikoma utilizam para conquistar os objetivos do Leão nas cortes.
 
-Para mais informações sobre a família Ikoma, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Ikoma).
+*Para mais informações sobre a família Ikoma, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Ikoma).*
 
 
 #### A Família Kitsu
@@ -238,9 +238,9 @@ Para mais informações sobre a família Ikoma, clique [aqui](https://l5a.fandom
 - Glória: 40
 - Riqueza Inicial: 4 koku
 
-Os Kitsu são conhecidos por serem tradicionais e conservadores. Todos os Kitsu respondem ao seus ancestrais, e aqueles que não tem talento para falar com os espíritos ancestrais, costumam cuidar de tumbas e santuários, ou de alguma forma honrar os nobres falecidos do Leão.
+> Os Kitsu são conhecidos por serem tradicionais e conservadores. Todos os Kitsu respondem ao seus ancestrais, e aqueles que não tem talento para falar com os espíritos ancestrais, costumam cuidar de tumbas e santuários, ou de alguma forma honrar os nobres falecidos do Leão.
 
-Para mais informações sobre a família Kitsu, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Kitsu).
+*Para mais informações sobre a família Kitsu, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Kitsu).*
 
 
 #### A Família Matsu
@@ -249,9 +249,9 @@ Para mais informações sobre a família Kitsu, clique [aqui](https://l5a.fandom
 - Glória: 44
 - Riqueza Inicial: 5 koku
 
-Os Matsu são uma família do Clã Leão, conhecidos por serem esquentados, emotivos, voluntariosos e intratáveis. Os Matsu são criados para lutar por qualquer causa que considerem justa. Cada guerreiro é criado para a guerra desde o berço, para empunhar a katana com Perícia surpreendente e morrer pela glória de Rokugan.
+> Os Matsu são uma família do Clã Leão, conhecidos por serem esquentados, emotivos, voluntariosos e intratáveis. Os Matsu são criados para lutar por qualquer causa que considerem justa. Cada guerreiro é criado para a guerra desde o berço, para empunhar a katana com Perícia surpreendente e morrer pela glória de Rokugan.
 
-Para mais informações sobre a família Matsu, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Matsu).
+*Para mais informações sobre a família Matsu, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Matsu).*
 
 
 
@@ -261,9 +261,9 @@ Para mais informações sobre a família Matsu, clique [aqui](https://l5a.fandom
 - Incremento de Perícia: +1 Teologia
 - Status: 30
 
-O Clã Fênix é um dos sete Grandes Clãs, fundado pelo Kami Shiba. Eles são os mestres da magia de Rokugan, mas eles também são pacifistas convictos e têm pouco interesse em guerra. Eles possuem grandes quantidades de shugenja e um Conselho de Mestres Elementais, que são os líderes do clã.
+> O Clã Fênix é um dos sete Grandes Clãs, fundado pelo Kami Shiba. Eles são os mestres da magia de Rokugan, mas eles também são pacifistas convictos e têm pouco interesse em guerra. Eles possuem grandes quantidades de shugenja e um Conselho de Mestres Elementais, que são os líderes do clã.
 
-Para mais informações sobre o clã Fênix, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_F%C3%AAnix).
+*Para mais informações sobre o clã Fênix, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_F%C3%AAnix).*
 
 
 #### A Família Asako
@@ -272,9 +272,9 @@ Para mais informações sobre o clã Fênix, clique [aqui](https://l5a.fandom.co
 - Glória: 40
 - Riqueza Inicial: 5 koku
 
-A família Asako é uma das famílias do Clã Fênix, sendo principalmente estudiosos do Tao. Os Asako possuem uma pequena ordem de monges que mantêm suas bibliotecas e mantém os maiores segredos do Tao escondidos, até que o mundo esteja pronto para as suas verdades.
+> A família Asako é uma das famílias do Clã Fênix, sendo principalmente estudiosos do Tao. Os Asako possuem uma pequena ordem de monges que mantêm suas bibliotecas e mantém os maiores segredos do Tao escondidos, até que o mundo esteja pronto para as suas verdades.
 
-Para mais informações sobre a família Asako, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Asako).
+*Para mais informações sobre a família Asako, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Asako).*
 
 
 #### A Família Isawa
@@ -283,9 +283,9 @@ Para mais informações sobre a família Asako, clique [aqui](https://l5a.fandom
 - Glória: 44
 - Riqueza Inicial: 5 koku
 
-Os Isawa são os principais estudiosos e shugenja do Império. Muitas das tradições shugenja do Império se originaram no seio da família Isawa e mais crianças Isawa nascem com a capacidade de ouvir os kami do que emqualquer outra família.
+> Os Isawa são os principais estudiosos e shugenja do Império. Muitas das tradições shugenja do Império se originaram no seio da família Isawa e mais crianças Isawa nascem com a capacidade de ouvir os kami do que emqualquer outra família.
 
-Para mais informações sobre a família Isawa, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Isawa).
+*Para mais informações sobre a família Isawa, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Isawa).*
 
 
 #### A Família Kaito
@@ -294,9 +294,9 @@ Para mais informações sobre a família Isawa, clique [aqui](https://l5a.fandom
 - Glória: 40
 - Riqueza Inicial: 4 koku
 
-A Família Kaito era uma família Vassala da Família Isawa. Eventualmente foram elevados à condição de família plena do Clã Fênix em 1123.
+> A Família Kaito era uma família Vassala da Família Isawa. Eventualmente foram elevados à condição de família plena do Clã Fênix em 1123.
 
-Para mais informações sobre a família Kaito, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Kaito).
+*Para mais informações sobre a família Kaito, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Kaito).*
 
 
 #### A Família Shiba
@@ -305,9 +305,9 @@ Para mais informações sobre a família Kaito, clique [aqui](https://l5a.fandom
 - Glória: 40
 - Riqueza Inicial: 5 koku
 
-Os Shiba são uma família do Clã Fênix. O Campeão do Clã Fênix é selecionado entre eles. Cada Shiba, até mesmo o Campeão da Fênix, jurou servir à Família Isawa e se ajoelhou diante deles. Os Shiba são a única família guerreira da Fênix, e os yôjimbô mais famosos do Império.
+> Os Shiba são uma família do Clã Fênix. O Campeão do Clã Fênix é selecionado entre eles. Cada Shiba, até mesmo o Campeão da Fênix, jurou servir à Família Isawa e se ajoelhou diante deles. Os Shiba são a única família guerreira da Fênix, e os yôjimbô mais famosos do Império.
 
-Para mais informações sobre a família Shiba, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Shiba).
+*Para mais informações sobre a família Shiba, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Shiba).*
 
 
 
@@ -317,9 +317,9 @@ Para mais informações sobre a família Shiba, clique [aqui](https://l5a.fandom
 - Incremento de Perícia: +1 Subterfúgio
 - Status: 35
 
-Considerado como A Mão Oculta do Imperador, o Grande Clã mais leal ao Império Esmeralda, o Escorpião seria a última esperança de Rokugan quando a Escuridão caísse, protegendo o Império por quaisquer meios necessários, tais como mentir, roubar, trapacear, ou usar chantagens, venenos ou sabotagens. O resto de Rokugan os considera vilões.
+> Considerado como A Mão Oculta do Imperador, o Grande Clã mais leal ao Império Esmeralda, o Escorpião seria a última esperança de Rokugan quando a Escuridão caísse, protegendo o Império por quaisquer meios necessários, tais como mentir, roubar, trapacear, ou usar chantagens, venenos ou sabotagens. O resto de Rokugan os considera vilões.
 
-Para mais informações sobre o clã Escorpião, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_Escorpi%C3%A3o).
+*Para mais informações sobre o clã Escorpião, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_Escorpi%C3%A3o).*
 
 
 #### A Família Bayushi
@@ -328,9 +328,9 @@ Para mais informações sobre o clã Escorpião, clique [aqui](https://l5a.fando
 - Glória: 44
 - Riqueza Inicial: 8 koku
 
-Os Bayushi são charmosos, impiedosos, manipuladores e cruéis, usando as artes da chantagem, do veneno e da sedução para controlar os inimigos do Império. Para os Bayushi, seus métodos justificam o objetivo final: um império próspero e estável.
+> Os Bayushi são charmosos, impiedosos, manipuladores e cruéis, usando as artes da chantagem, do veneno e da sedução para controlar os inimigos do Império. Para os Bayushi, seus métodos justificam o objetivo final: um império próspero e estável.
 
-Para mais informações sobre a família Bayushi, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Bayushi).
+*Para mais informações sobre a família Bayushi, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Bayushi).*
 
 
 #### A Família Shosuro
@@ -339,9 +339,9 @@ Para mais informações sobre a família Bayushi, clique [aqui](https://l5a.fand
 - Glória: 40
 - Riqueza Inicial: 6 koku
 
-Uma família de artistas e atores talentosos, de suas fileiras saem os espiões e sabotadores do clã, bem como os envenenadores e assassinos, além dos sinistros ninjas.
+> Uma família de artistas e atores talentosos, de suas fileiras saem os espiões e sabotadores do clã, bem como os envenenadores e assassinos, além dos sinistros ninjas.
 
-Para mais informações sobre a família Shosuro, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Shosuro).
+*Para mais informações sobre a família Shosuro, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Shosuro).*
 
 
 #### A Família Soshi
@@ -350,9 +350,9 @@ Para mais informações sobre a família Shosuro, clique [aqui](https://l5a.fand
 - Glória: 40
 - Riqueza Inicial: 6 koku
 
-Uma família de shugenja, os Soshi dominaram a sutil arte de convocar os kami silenciosamente. Algumas pessoas alegam que os Soshi usam as próprias sombras como uma arma ou um escudo.
+> Uma família de shugenja, os Soshi dominaram a sutil arte de convocar os kami silenciosamente. Algumas pessoas alegam que os Soshi usam as próprias sombras como uma arma ou um escudo.
 
-Para mais informações sobre a família Soshi, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Soshi).
+*Para mais informações sobre a família Soshi, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Soshi).*
 
 
 #### A Família Yogo
@@ -361,9 +361,9 @@ Para mais informações sobre a família Soshi, clique [aqui](https://l5a.fandom
 - Glória: 39
 - Riqueza Inicial: 4 koku
 
-Uma família de shugenjas descendente do Clã Fênix, que protege o Império da influência de Fu Leng e pune aqueles que se embrenham em magias proibidas.
+> Uma família de shugenjas descendente do Clã Fênix, que protege o Império da influência de Fu Leng e pune aqueles que se embrenham em magias proibidas.
 
-Para mais informações sobre a família Yogo, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Yogo).
+*Para mais informações sobre a família Yogo, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Yogo).*
 
 
 
@@ -373,9 +373,10 @@ Para mais informações sobre a família Yogo, clique [aqui](https://l5a.fandom.
 - Incremento de Perícia: +1 Sobrevivência
 - Status: 30
 
-O Clã Unicórnio, o Clã do Vento, que antes era conhecido como o Clã Ki-Rin, é um dos sete Grandes Clãs, fundado pela Kami Shinjo. Eles são um clã agressivo, prático e nômade que dominou as artes da guerra e da mobilidade.
+> O Clã Unicórnio, o Clã do Vento, que antes era conhecido como o Clã Ki-Rin, é um dos sete Grandes Clãs, fundado pela Kami Shinjo. Eles são um clã agressivo, prático e nômade que dominou as artes da guerra e da mobilidade.
 
-Para mais informações sobre o clã Unicórnio, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_Unic%C3%B3rnio).
+*Para mais informações sobre o clã Unicórnio, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_Unic%C3%B3rnio).*
+
 
 #### A Família Ide
 - Incremento de Anel: +1 Terra ou +1 Água
@@ -383,9 +384,9 @@ Para mais informações sobre o clã Unicórnio, clique [aqui](https://l5a.fando
 - Glória: 40
 - riqueza Inicial: 9 koku
 
-Os sábios e carismáticos Ide atuam como diplomatas, cortesões e até mesmo mercadores por toda Rokugan. Eles buscam irradiar calma e competência, buscando construir amizades e alianças no Império e às vezes até mesmo fora dele. Os Ide aprenderam a misturar seus costumes estrangeiros às tradições do Império para melhor lidar com seus primos. Durante a jornada para fora do Império, a Horda de Ide ficou conhecida como a Horda Dourada, e eles reuniram o conhecimento contido nas Crônicas de Ide.
+> Os sábios e carismáticos Ide atuam como diplomatas, cortesões e até mesmo mercadores por toda Rokugan. Eles buscam irradiar calma e competência, buscando construir amizades e alianças no Império e às vezes até mesmo fora dele. Os Ide aprenderam a misturar seus costumes estrangeiros às tradições do Império para melhor lidar com seus primos. Durante a jornada para fora do Império, a Horda de Ide ficou conhecida como a Horda Dourada, e eles reuniram o conhecimento contido nas Crônicas de Ide.
 
-Para mais informações da família Ide, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Ide).
+*Para mais informações sobre a família Ide, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Ide).*
 
 
 #### A Família Iuchi
@@ -394,9 +395,9 @@ Para mais informações da família Ide, clique [aqui](https://l5a.fandom.com/pt
 - Glória: 40
 - Riqueza Inicial: 5 koku
 
-A família Iuchi, batizada em homenagem ao seu fundador, Iuchi, é uma das famílias do Clã Unicórnio, famosa por seu uso da magia do meishôdô. Os anos explorando as terras além do Império fizeram da família Iuchi a família shugenja mais mente aberta e disposta a novas experiências.
+> A família Iuchi, batizada em homenagem ao seu fundador, Iuchi, é uma das famílias do Clã Unicórnio, famosa por seu uso da magia do meishôdô. Os anos explorando as terras além do Império fizeram da família Iuchi a família shugenja mais mente aberta e disposta a novas experiências.
 
-Para mais informações sobre a família Iuchi, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Iuchi).
+*Para mais informações sobre a família Iuchi, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Iuchi).*
 
 
 #### A Família Moto
@@ -405,9 +406,9 @@ Para mais informações sobre a família Iuchi, clique [aqui](https://l5a.fandom
 - Glória: 40
 - Riqueza Inicial: 6 koku
 
-Os Moto são uma das famílias do Clã Unicórnio. A horda dos Moto se uniu ao Clã durante a jornada do Unicórnio para fora do Império, na época o clã era chamado de Clã Ki-Rin. Os moto são conhecidos pelo seus modos sombrios e azedos. Khanbulak é o centro ancestral de poder da família.
+> Os Moto são uma das famílias do Clã Unicórnio. A horda dos Moto se uniu ao Clã durante a jornada do Unicórnio para fora do Império, na época o clã era chamado de Clã Ki-Rin. Os moto são conhecidos pelo seus modos sombrios e azedos. Khanbulak é o centro ancestral de poder da família.
 
-Para mais informações sobre a família Moto, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Moto).
+*Para mais informações sobre a família Moto, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Moto).*
 
 
 #### A Família Shinjo
@@ -416,9 +417,9 @@ Para mais informações sobre a família Moto, clique [aqui](https://l5a.fandom.
 - Glória: 44
 - Riqueza Inicial: 8 koku
 
-A Família Shinjo é a família governante do Clã Unicórnio, tendo sido batizada em homenagem à Kami Shinjo. Eles são tanto grandes líderes militares quanto diplomatas. Durante a jornada para fora do Império, a horda de Shinjo ficou conhecida como Horda Azul.
+> A Família Shinjo é a família governante do Clã Unicórnio, tendo sido batizada em homenagem à Kami Shinjo. Eles são tanto grandes líderes militares quanto diplomatas. Durante a jornada para fora do Império, a horda de Shinjo ficou conhecida como Horda Azul.
 
-Para mais informações sobre a família Shinjo, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Shinjo).
+*Para mais informações sobre a família Shinjo, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Shinjo).*
 
 
 #### A Família Utaku
@@ -427,9 +428,9 @@ Para mais informações sobre a família Shinjo, clique [aqui](https://l5a.fando
 - Glória: 44
 - Riqueza Inicial: 6 koku
 
-Os Utaku são uma das famílias do Clã Unicórnio, formada por ferozes donzelas guerreiras e jovens que treinam estilos acrobáticos de cavalaria e guerra. Essa família é renomada por seu comportamento impetuoso. Durante sua jornada fora do Império, a horda de Utaku Shiko ficou conhecida como a Horda Roxa.
+> Os Utaku são uma das famílias do Clã Unicórnio, formada por ferozes donzelas guerreiras e jovens que treinam estilos acrobáticos de cavalaria e guerra. Essa família é renomada por seu comportamento impetuoso. Durante sua jornada fora do Império, a horda de Utaku Shiko ficou conhecida como a Horda Roxa.
 
-Para mais informações sobre a família utaku, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Utaku).
+*Para mais informações sobre a família utaku, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Utaku).*
 
 
 
