@@ -26,7 +26,7 @@ Escolha uma das famílias disponíveis dentro de seu clã e anote na ficha de pe
 - Incremento de Perícia: +1 Atletismo
 - Status: 30
 
-O Clã Caranguejo é um dos sete Grandes Clãs, atuando como os Defensores de Rokugan. Eles passam as suas vidas acima da Muralha Kaiu, se mantendo vigilantes ao longo da borda setentrional de Rokugan para defender o Império do próximo ataque das Terras Sombrias.
+> O Clã Caranguejo é um dos sete Grandes Clãs, atuando como os Defensores de Rokugan. Eles passam as suas vidas acima da Muralha Kaiu, se mantendo vigilantes ao longo da borda setentrional de Rokugan para defender o Império do próximo ataque das Terras Sombrias.
 
 Para mais informações sobre o clã Caranguejo, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Cl%C3%A3_Caranguejo).
 
@@ -37,7 +37,7 @@ Para mais informações sobre o clã Caranguejo, clique [aqui](https://l5a.fando
 - Glória: 44
 - Riqueza Inicial: 4 koku
 
-A Família Hida é a família governante do Clã Caranguejo. Os membros dessa família são grandes e fortes, resistentes e firmes, tendo pouca paciência para as fraquezas dos outros. Extremamente pragmáticos e com pouco tempo para as firulas da corte, muitas vezes veem com amargura as pilhérias e o tratamento condescendente que lhes é dispensado devido às suas maneiras.
+> A Família Hida é a família governante do Clã Caranguejo. Os membros dessa família são grandes e fortes, resistentes e firmes, tendo pouca paciência para as fraquezas dos outros. Extremamente pragmáticos e com pouco tempo para as firulas da corte, muitas vezes veem com amargura as pilhérias e o tratamento condescendente que lhes é dispensado devido às suas maneiras.
 
 Para mais informações sobre a família Hida, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Hida).
 
@@ -657,7 +657,7 @@ Escolha uma das seguintes opções e incremente o ranque de seu anel com o valor
 
 
 
-## 5. Quem é seu Lorde e qual é seu dever para com ele?
+## 5. Quem é seu senhor e qual é seu dever para com ele?
 Desenvolva um giri. Giri é o dever e a relação que você tem com seu lorde. Você deve protegê-lo, agindo como um guarda-costas, ou o serve como magistrado, coletando impostos das vilas sob seu comando, ou quem sabe seu dever para com ele é defender alguma relíquia poderosa que ele possui das garras dos outros clãs?  
 Um giri muitas das vezes entra em conflito com seu ninjo, que é seus desejos pessoais. Anote seu giri na ficha de personagem. Para saber mais sobre giri, consulte a p. 39 do capítulo um.
 
