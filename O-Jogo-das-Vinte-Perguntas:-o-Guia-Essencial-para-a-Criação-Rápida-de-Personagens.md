@@ -1,4 +1,4 @@
-# O Jogo das Vinte Perguntas: o Guia Essencial para a Criação Rápida de Personagem
+# O Jogo das Vinte Perguntas: o Guia Essencial para a Criação Rápida de Personagens
 As perguntas a seguir é um mero resumo do Jogo das Vinte Perguntas encontrado no livro básico de Legend of the Five Rings RPG, fornecendo um meio rápido para a consulta das estatísticas fornecidas durante a criação de personagem, e ao mesmo tempo auxiliando jogadores iniciantes que não tem o domínio do idioma inglês.
 Por se tratar de um resumo, as perguntas podem soar vagas e descontextualizadas, não tendo a mesma abrangência que são abordadas no livro básico.
 
@@ -678,7 +678,7 @@ Para mais informações a respeito do Ninjo, consulte a p. 38 do Capítulo 1.
 Seu personagem abraça os ideais e objetivos do clã ou eles se encontram em conflito com eles?
 Seu personagem concorda com as políticas atuais ou as considera como erros?
 
-Escolha uma das seguintes opções:
+*Escolha uma das seguintes opções:*
 - Se seu personagem acredita firmemente nos preceitos de seu clã e nos valores que ele preza, ganhe +5 de glória com base em sua reputação como um membro destacado de sua comunidade.
 - Se o seu personagem discordar fundamentalmente das crenças, políticas ou práticas de seu clã e já as desafiou no passado, ganhe 1 ranque em uma perícia em que você tenha 0 ranque.
 
@@ -686,9 +686,9 @@ Escolha uma das seguintes opções:
 
 
 ## 8. O que seu personagem pensa sobre o Bushido?
-Escolha uma das seguintes opções
+*Escolha uma das seguintes opções:*
 - Se a crença do seu personagem em viver de acordo com uma interpretação ortodoxa do Bushido for muito firme, ganhe +10 de honra.
-- Se o seu personagem diverge de algumas ou de todas as crenças comuns sobre como o samurai deve se comportar com honra, ganhe 1 ranque em uma das seguintes perícias: Comércio, Trabalho, Medicina, Navegação , Subterfúgio ou Sobrevivência. 
+- Se o seu personagem diverge de algumas ou de todas as crenças comuns sobre como o samurai deve se comportar com honra, ganhe 1 ranque em uma das seguintes perícias: Comércio, Labor, Medicina, Navegação , Subterfúgio ou Sobrevivência. 
 
 
 
@@ -696,7 +696,7 @@ Escolha uma das seguintes opções
 ## 9. Qual a maior realização de seu personagem?
 Qual é a maior conquista do seu personagem até agora, e como eles a realizaram? Seu personagem pode ter ganhado um torneio ou evento graças à habilidade inata, criado uma obra de arte que chamou a atenção de seu daimyo, matado uma fera notável durante uma caçada ou até mesmo ter tomado a iniciativa de cultivar um casamento político vantajoso.
 
-Além de decidir sobre a maior conquista do seu personagem até agora, escolha uma vantagem de distinção que foi a chave para realizar esse sucesso, ou que seu personagem se desenvolveu como resultado dele. Consulte Distinções específicas, na p. 101, para uma lista de opções.
+*Além de decidir sobre a maior conquista do seu personagem até então, escolha uma vantagem de distinção que foi a chave para realizar esse sucesso, ou que seu personagem se desenvolveu como resultado dele. Consulte Distinções específicas, na p. 101, para uma lista de opções.*
 
 
 
@@ -704,7 +704,7 @@ Além de decidir sobre a maior conquista do seu personagem até agora, escolha u
 ## 10. O que na vida mais retém seu personagem?
 Muitas coisas são esperadas de um samurai no Império Esmeralda, e quase todos os samurais têm algum desafio contínuo em sua vida que torna essas expectativas mais difíceis de cumprir. Esse desafio pode ser uma peculiaridade da personalidade, como ingenuidade, egoísmo ou mau humor; pode ser uma doença física ou deficiência; ou pode até ser uma vulnerabilidade espiritual, como uma maldição familiar.
 
-Escolha uma desvantagem de adversidade para o seu personagem. Consulte Adversidades específicas, na página 116, para obter uma lista de opções ou crie sua própria, com a aprovação do MJ.
+*Escolha uma desvantagem de adversidade para o seu personagem. Consulte Adversidades específicas, na página 116, para obter uma lista de opções ou crie sua própria, com a aprovação do MJ.*
 
 
 
@@ -712,7 +712,7 @@ Escolha uma desvantagem de adversidade para o seu personagem. Consulte Adversida
 ## 11. O que faz seu personagem se sentir em paz?
 A resposta a esta pergunta pode ser qualquer coisa, desde comida e bebida a atividades específicas, certos bens materiais ou pessoas em particular. Por que o personagem gosta ou não gosta dessas coisas? Resulta do compartilhamento da atividade com um ente querido no passado ou de uma fascinação aparentemente espontânea pelo assunto em si?
 
-Escolha uma vantagem de paixão relacionada aos interesses ou hobbies de seu personagem. Consulte Paixões específicas, na página 111, para obter uma lista de opções ou crie sua própria, com a aprovação do MJ.
+*Escolha uma vantagem de paixão relacionada aos interesses ou hobbies de seu personagem. Consulte Paixões específicas, na página 111, para obter uma lista de opções ou crie sua própria, com a aprovação do MJ.*
 
 
 
@@ -722,7 +722,7 @@ Que preocupação, medo ou fraqueza incomoda mais seu personagem?
 Os medos ou frustrações do seu personagem são derivados de experiências passadas, trauma ou fracasso pessoal? Eles estão relacionados a uma pessoa ou evento específico?
 Seu personagem compreende totalmente a origem de sua turbulência emocional ou eles têm problemas para expressar ou processar esses sentimentos?
 
-Escolha uma desvantagem de ansiedade para o seu personagem. Consulte Ansiedade Específica, na página 130, para obter uma lista de opções ou crie sua própria, com a aprovação do MJ.
+*Escolha uma desvantagem de ansiedade para o seu personagem. Consulte Ansiedade Específica, na página 130, para obter uma lista de opções ou crie sua própria, com a aprovação do MJ.*
 
 
 
@@ -732,24 +732,25 @@ Quem mais ensinou seu personagem sobre a vida, para melhor ou para pior? Um inst
 
 Na seção Relacionamentos da ficha de personagem, registre o nome da pessoa com quem seu personagem mais aprendeu, junto com a natureza de seu relacionamento.
 
-escolha uma das seguintes opções e obtenha o recurso listado:
-- Uma vantagem relacionada ao mentor de seu personagem e seu relacionamento.
-- Uma desvantagem relacionada ao mentor de seu personagem e seu relacionamento, e 1 ranque em uma perícia que seu personagem desenvolveu como resultado.
+*Escolha uma das seguintes opções e obtenha o recurso listado:*
+- Uma vantagem relacionada ao mentor de seu personagem e seu relacionamento com ele. Lembre-se que essa vantagem pode ser tanto uma distinção quanto uma paixão.
+- Uma desvantagem relacionada ao mentor de seu personagem e seu relacionamento com ele, e 1 ranque em uma perícia que seu personagem desenvolveu como resultado. Lembre-se que essa desvantagem pode ser tanto uma adversidade quanto uma ansiedade.
 
 
 
 
-## 14. O que as pessoas notam primeiro ao encontrar seu personagem?
+## 14. O que é a primeira coisa que as pessoas notam ao encontrar seu personagem?
 O que as pessoas mais reparam quando se deparam com seu personagem? Pode ser desde uma roupa estranha ou uma aparência que pode ser atribuida a partes distantes do Império e até mesmo além, até um comportamento menor, como morder os lábios quando está nervoso ou apertar as mãos para esconder seus dedos trêmulos.
 
-Registre a resposta em Personalidade, Hábitos e Seção peculiares de sua ficha de personagem.
-Além disso, escolha um equipamento estético distinto que seu personagem carregue ou use a maior parte do tempo (por exemplo, um lenço, enfeite de cabelo, bainha gravada, tapa-olho, etc).
+Registre a resposta na seção Personalidade, Hábitos e peculiaridades de sua ficha de personagem.
+*Além disso, escolha um equipamento estético distinto que seu personagem carregue ou use a maior parte do tempo (por exemplo, um lenço, enfeite de cabelo, bainha gravada, tapa-olho, etc).*
 
 
 
 
 ## 15. Como seu personagem reage a situações estressantes?
 Quais emoções seu personagem apresenta em momentos de estresse, e quais eventos desencadeam esses sentimentos? Qual comportamento físico ele demonstra em resposta a esses estresses?
+
 Pode ser desde ficar violento quando enfurecido, mudar para uma postura mais defensiva quando sob pressão ou a voz cair para um sussurro frio quando confrontado.
 Quanto mais sua pontuação de estresse se aproxima de sua compostura, seu personagem pode exibir esse comportamento.
 
@@ -763,7 +764,7 @@ A quais outros grupos dentro do Império Esmeralda seu personagem foi exposto, e
 
 Anote a resposta na seção Relacionamentos de sua ficha de personagem.
 
-Além disso, escolha um item de raridade 7 ou inferior que seu personagem recebeu como um presente de um desses grupos, levou em batalha lutando contra eles, ou que de outra forma se relaciona ou simboliza o relacionamento passado e contínuo do personagem com eles.
+*Além disso, escolha um item de raridade 7 ou inferior que seu personagem recebeu como um presente de um desses grupos, levou em batalha lutando contra eles, ou que de outra forma se relaciona ou simboliza o relacionamento passado e contínuo do personagem com eles.*
 
 
 
@@ -773,16 +774,17 @@ Seu personagem tem um relacionamento adequado com os pais ou eles estão separad
 
 Anote a resposta na seção Relacionamentos de sua ficha de personagem.
 
-Além disso, ganhe um ranque de uma perícia em que seu personagem tem 0 ranque, e determine se os pais de seu personagem aprovam este interesse extracurricular ou o vêem como um desvio lamentável, e por quê.
+*Além disso, ganhe um ranque de uma perícia em que seu personagem tem 0 ranque, e determine se os pais de seu personagem aprovam este interesse extracurricular ou o vêem como um desvio lamentável, e por quê.*
 
 
 
 
-## 18. Seu nome é em homenagem a quem?
-De quem é o nome do seu personagem? O que significa a concessão desse nome ao seu personagem? O que
-essa pessoa realizou durante sua vida? Como eles morreram ou ainda vivem? Seu personagem teve ou teve um relacionamento pessoal com esse ancestral? Seu personagem sente orgulho pelo nome que carrega ou tem medo de não corresponder à pessoa que representa?
+## 18. Seu nome foi escolhido para homenagear a qual ancestral?
+De quem é o nome do seu personagem? O que significa a concessão desse nome ao seu personagem? O que essa pessoa realizou durante sua vida? Como ele morreu, ou ainda está vivo? Seu personagem teve ou teve um relacionamento pessoal com esse ancestral? Seu personagem sente orgulho pelo nome que carrega ou tem medo de não corresponder à pessoa que representa?
 
-Primeiro, role um dado de dez lados duas vezes. Consulte os números na Tabela 2–1: Herança Samurai na página seguinte para ver as entradas de dois parentes famosos em potencial das últimas gerações. Escolha uma dessas duas opções como o parente para quem seu personagem foi nomeado. Em seguida, jogue um dado de dez lados novamente, conforme especificado por aquela entrada.
+**Lembre-se que esse nome se refere ao seu nome de nascença, ou seja, o nome que você tinha antes de sua cerimônia de Genppuku.**
+
+*Primeiro, role um dado de dez lados duas vezes. Consulte os números na Tabela 2–1: Herança Samurai na página seguinte para ver as entradas de dois parentes famosos em potencial das últimas gerações. Escolha uma dessas duas opções como o parente para quem seu personagem foi nomeado. Em seguida, jogue um dado de dez lados novamente, conforme especificado por aquela entrada.*
 
 A critério do MJ, todos os jogadores em um jogo podem escolher o primeiro resultado, o segundo resultado ou ambos os resultados.
 
@@ -805,8 +807,7 @@ A critério do MJ, todos os jogadores em um jogo podem escolher o primeiro resul
 ## 19. Qual é o nome pessoal de seu personagem?
 Depois de escolher o nome do ancestral que o nome de seu personagem homenageia, escolha o nome pessoal derivado dele pelo qual seu personagem é conhecido. Pode ser o mesmo nome ou uma alteração com significado para o seu personagem. É o nome que fica inscrito no cadastro familiar, em substituição ao nome que usavam quando criança.
 
-O que significa o nome do seu personagem? A aparência do seu personagem combina com o nome dele ou os dois são incongruentes?
-
+**Lembre-se que esse nome é o nome que seu personagem é conhecido após a cerimônia de Genppuku.**
 
 
 
