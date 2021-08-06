@@ -39,7 +39,7 @@ Para mais informações sobre o clã Caranguejo, clique [aqui](https://l5a.fando
 
 > A Família Hida é a família governante do Clã Caranguejo. Os membros dessa família são grandes e fortes, resistentes e firmes, tendo pouca paciência para as fraquezas dos outros. Extremamente pragmáticos e com pouco tempo para as firulas da corte, muitas vezes veem com amargura as pilhérias e o tratamento condescendente que lhes é dispensado devido às suas maneiras.
 
-Para mais informações sobre a família Hida, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Hida).
+*Para mais informações sobre a família Hida, clique [aqui](https://l5a.fandom.com/pt-br/wiki/Fam%C3%ADlia_Hida).*
 
 
 #### A Família Hiruma
