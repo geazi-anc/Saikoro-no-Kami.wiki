@@ -1,4 +1,13 @@
 # O Jogo das Vinte Perguntas: o Guia Essencial para a Criação Rápida de Personagens
+Nota importante: durante a criação de personagens, todos os anéis começam automaticamente com 1 ranque em cada anel, enquanto que as perícias começam com 0 ranque.
+Ainda durante a criação de personagens, nenhum anel ou perícia pode ter mais do que 3 ranques.
+
+A Ficha de Personagem pode ser baixada diretamente do site da Fantasy Flight games, clicando [aqui](https://images-cdn.fantasyflightgames.com/filer_public/38/40/384080cf-4e60-4b7d-9284-ced94df1a9f7/l5r02_character-sheet-2-page.pdf).
+
+
+
+
+## Nota do tradutor
 As perguntas a seguir é um mero resumo do Jogo das Vinte Perguntas encontrado no livro básico de Legend of the Five Rings RPG, fornecendo um meio rápido para a consulta das estatísticas fornecidas durante a criação de personagem, e ao mesmo tempo auxiliando jogadores iniciantes que não tem o domínio do idioma inglês.
 Por se tratar de um resumo, as perguntas podem soar vagas e descontextualizadas, não tendo a mesma abrangência que são abordadas no livro básico.
 
